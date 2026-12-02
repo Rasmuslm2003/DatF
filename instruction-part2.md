@@ -60,6 +60,7 @@ When you import functions from a package, python will create a `__pycache__/` fo
 ## Implementing Monte Carlo Propagation
 You are now ready to actually write the code you want to reuse inside your version of `propagation.py`. As a quick reminder, the algorithm we want to implement is the following:
  
+
 1. **Define uncertain inputs:** for instance two variables, normal and poisson: $X\sim N(\mu_x,\sigma_x)$ and $Y\sim P(\lambda_y)$
 2. **Define a function to propagate the inputs through:** for instance $f(x,y) = x \cdot e^{-y}$
 3. **Draw a lot of random input values:** $(x_1, y_1), (x_2, y_2), \cdots,(x_n,y_n)$
