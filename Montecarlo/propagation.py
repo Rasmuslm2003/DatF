@@ -40,6 +40,9 @@ def propagate(rng: np.random.Generator, inputs: list, f: Callable, n: int = 1000
         elif dist_type == "empirical":
             sample = rng.choice(params[0], size=n, replace=True)
 
+        elif dist_type=="Uniform":
+            sample=rng.uniform(params[0],params[1],n)
+
         samples.append(sample)
 
     result = f(*samples)
